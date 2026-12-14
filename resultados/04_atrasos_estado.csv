@@ -1,0 +1,28 @@
+﻿posicao;uf;nome_estado;regiao;pedidos_entregues;pedidos_atrasados;atrasados_pct;atrasados_pct_brasil;diferenca_vs_brasil_pp;atraso_medio_quando_atrasa_dias;participacao_entregas_pct;participacao_atrasos_pct
+1;AL;Alagoas;Nordeste;397;85;21,4;6,8;14,6;9,5;0,4;1,3
+2;MA;Maranhão;Nordeste;717;125;17,4;6,8;10,6;10,5;0,7;1,9
+3;SE;Sergipe;Nordeste;335;51;15,2;6,8;8,4;16,2;0,3;0,8
+4;PI;Piauí;Nordeste;476;66;13,9;6,8;7,1;13,3;0,5;1,0
+5;CE;Ceará;Nordeste;1279;176;13,8;6,8;7,0;15,2;1,3;2,7
+6;RR;Roraima;Norte;41;5;12,2;6,8;5,4;36,4;0,0;0,1
+6;BA;Bahia;Nordeste;3256;396;12,2;6,8;5,4;12,0;3,4;6,1
+8;RJ;Rio de Janeiro;Sudeste;12350;1495;12,1;6,8;5,3;13,5;12,8;22,9
+9;PA;Pará;Norte;946;106;11,2;6,8;4,4;12,8;1,0;1,6
+10;ES;Espírito Santo;Sudeste;1995;214;10,7;6,8;3,9;11,3;2,1;3,3
+11;PB;Paraíba;Nordeste;517;54;10,4;6,8;3,6;10,3;0,5;0,8
+12;TO;Tocantins;Norte;274;27;9,9;6,8;3,1;6,5;0,3;0,4
+13;MS;Mato Grosso do Sul;Centro-Oeste;701;68;9,7;6,8;2,9;8,3;0,7;1,0
+14;PE;Pernambuco;Nordeste;1593;153;9,6;6,8;2,8;12,0;1,7;2,3
+15;RN;Rio Grande do Norte;Nordeste;474;44;9,3;6,8;2,5;14,5;0,5;0,7
+16;SC;Santa Catarina;Sul;3546;291;8,2;6,8;1,4;8,3;3,7;4,5
+17;GO;Goiás;Centro-Oeste;1957;128;6,5;6,8;-0,3;11,4;2,0;2,0
+18;RS;Rio Grande do Sul;Sul;5344;325;6,1;6,8;-0,7;10,2;5,5;5,0
+19;MT;Mato Grosso;Centro-Oeste;886;53;6,0;6,8;-0,8;10,6;0,9;0,8
+20;DF;Distrito Federal;Centro-Oeste;2080;118;5,7;6,8;-1,1;7,4;2,2;1,8
+21;MG;Minas Gerais;Sudeste;11354;519;4,6;6,8;-2,2;8,4;11,8;7,9
+22;SP;São Paulo;Sudeste;40494;1820;4,5;6,8;-2,3;8,3;42,0;27,9
+23;PR;Paraná;Sul;4923;199;4,0;6,8;-2,8;8,3;5,1;3,0
+24;AC;Acre;Norte;80;3;3,8;6,8;-3,0;18,7;0,1;0,0
+25;AP;Amapá;Norte;67;2;3,0;6,8;-3,8;72,5;0,1;0,0
+26;RO;Rondônia;Norte;243;7;2,9;6,8;-3,9;5,6;0,3;0,1
+27;AM;Amazonas;Norte;145;4;2,8;6,8;-4,0;30,3;0,2;0,1

@@ -1,0 +1,15 @@
+﻿indicador;valor;observacao
+pedidos_validos;98199,0;pedidos com itens, exceto cancelados/indisponíveis (set/2016-out/2018)
+faturamento_total;15740216,93;produtos + frete, R$
+receita_produtos;13494400,74;R$
+receita_frete;2245816,19;R$
+ticket_medio;160,29;R$ por pedido (produtos + frete)
+pedidos_entregues;96470,0;status delivered com data de entrega
+pedidos_atrasados;6534,0;entregues após a data prometida
+atrasados_pct;6,8;% dos entregues
+prazo_medio_entrega_dias;12,6;compra -> entrega, dias
+pedidos_avaliados;97467,0;pedidos com ao menos 1 avaliação
+nota_media;4,12;1 a 5
+faturamento_jan_ago_2017;3575074,8;R$
+faturamento_jan_ago_2018;8595671,27;R$
+crescimento_jan_ago_2018_vs_2017_pct;140,4;%

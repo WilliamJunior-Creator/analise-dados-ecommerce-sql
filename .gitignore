@@ -1,0 +1,24 @@
+# dados brutos (baixados por scripts/baixar_dados.py) e banco gerado
+dados/brutos/
+dados/*.db
+dados/*.db-journal
+*.parcial
+
+# resultados gerados a partir da amostra (para não sobrescrever os oficiais por engano)
+resultados_amostra/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Power BI: arquivos temporários (o .pbix final PODE ser versionado)
+*.pbix.bak
+~$*
+
+# sistema
+.DS_Store
+Thumbs.db
+desktop.ini

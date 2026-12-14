@@ -1,0 +1,6 @@
+﻿faixa_atraso;pedidos;participacao_pedidos_pct;nota_media;notas_ruins_1_2_pct;notas_5_pct;notas_ruins_1_2;participacao_notas_ruins_pct
+1. No prazo ou antes;89443;93,3;4,29;9,2;62,2;8257;67,5
+2. Atraso de 1 a 3 dias;1852;1,9;3,29;32,2;33,2;596;4,9
+3. Atraso de 4 a 7 dias;1748;1,8;2,11;67,6;14,1;1181;9,7
+4. Atraso de 8 a 14 dias;1446;1,5;1,67;80,1;6,8;1158;9,5
+5. Atraso de 15+ dias;1335;1,4;1,73;78,2;7,2;1044;8,5
